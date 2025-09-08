@@ -1,0 +1,31 @@
+{
+    "name": "todo-list-app",
+    "version": "2.0.0",
+    "description": "A refactored To-Do List App with Express.js, CRUD operations, and JSON storage",
+    "main": "app-refactored.js",
+    "scripts": {
+        "start": "node app-refactored.js",
+        "dev": "nodemon app-refactored.js",
+        "start:legacy": "node app.js",
+        "hello": "node server.js",
+        "test": "echo \"No tests specified\" && exit 0",
+        "lint": "echo \"No linter configured\" && exit 0"
+    },
+    "keywords": [
+        "nodejs",
+        "express",
+        "todo",
+        "crud",
+        "json",
+        "body-parser"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "body-parser": "^1.20.2"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}
